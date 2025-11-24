@@ -1,0 +1,44 @@
+[
+{
+    "nome": "Filmes" ,
+    "subnome": "Os mais assistidos de 2025" ,
+    "descricao": "Venha ver quais são os filmes mais assistidos de 2025!" ,
+    "link": "https://www.imdb.com/pt/list/ls591509508"
+},
+{
+    "nome": "Filmes perfeitos para o Natal" ,
+    "subnome": "O clima do Natal está no Ar" ,
+    "descricao": "Venha conferir os melhores filmes para entrar no espírito natalino!" ,
+    "link": "https://www.omelete.com.br/filmes/filmes-natalinos-essenciais"
+},
+{
+    "nome": "Filmes de Romance" ,
+    "subnome": "O amor está no Ar" ,
+    "descricao": "Venha conferir os melhores filmes para sonhar acordado sobre o par perfeito!" ,
+    "link": "https://www.techtudo.com.br/listas/2025/02/12-filmes-de-romance-e-drama-para-assistir-com-um-lencinho-do-lado-streaming.ghtml"
+},
+{
+    "nome": "Filmes de Ação" ,
+    "subnome": "Adrenalina pura" ,
+    "descricao": "Venha conferir os melhores filmes de ação para quem gosta de emoção!" ,
+    "link": "https://www.cinepop.com.br/2022/12/10-melhores-filmes-de-acao-da-decada/"
+},
+{
+    "nome": "Filmes de Comédia" ,
+    "subnome": "Para morrer de rir" ,
+    "descricao": "Seleção com as comédias mais engraçadas para alegrar o seu dia!" ,
+    "link": "https://www.adorocinema.com/noticias/filmes/noticia-1000030524/"
+},
+{
+    "nome": "Filmes de Terror" ,
+    "subnome": "Para não dormir à noite" ,
+    "descricao": "Os filmes mais assustadores para quem tem coragem. Você encara?" ,
+    "link": "https://www.omelete.com.br/listas/melhores-filmes-de-terror"
+},
+{
+    "nome": "Filmes de Ficção Científica" ,
+    "subnome": "Viagens a outros mundos" ,
+    "descricao": "Explore o futuro, o espaço e tecnologias incríveis com estes filmes de ficção científica." ,
+    "link": "https://canaltech.com.br/cinema/os-25-melhores-filmes-de-ficcao-cientifica-disponiveis-no-streaming/"
+}
+]
